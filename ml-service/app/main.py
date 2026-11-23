@@ -5,6 +5,8 @@ from fastapi import FastAPI, HTTPException
 from app.model_loader import RiskModel
 from app.schemas import PredictRequest, PredictResponse
 
+import utils.transport
+import utils.session
 estado: dict[str, RiskModel] = {}
 
 
