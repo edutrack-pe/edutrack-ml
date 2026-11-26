@@ -150,7 +150,6 @@ activemq-data/
 *.sage.py
 
 # Environments
-.env
 .envrc
 .venv
 env/
@@ -220,9 +219,10 @@ __marimo__/
 .streamlit/secrets.toml
 
 # EduTrack
-.env
 *.joblib
 ml-research/data/*
 !ml-research/data/.gitkeep
 !ml-research/data/README.md
 .ipynb_checkpoints/
+config.bat
+node_modules
