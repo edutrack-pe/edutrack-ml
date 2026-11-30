@@ -1,6 +1,6 @@
 # Blueprint de Render (plan gratuito) para el servicio de ML de EduTrack.
 # Render > New > Blueprint > repositorio edutrack-ml > rama "deploy".
-# La imagen entrena el modelo sintético durante el build (scripts/train_dummy.py).
+# La imagen entrena el modelo durante el build (python -m pipeline.entrenar, dataset sintético de 10 000 filas).
 services:
   - type: web
     name: edutrack-ml
